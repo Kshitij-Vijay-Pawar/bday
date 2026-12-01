@@ -1,0 +1,21 @@
+name: BDay Native CI
+
+on:
+  push:
+    branches:
+      - '**'
+
+jobs:
+  build_android:
+    name: Build Android App
+    type: build
+    params:
+      platform: android
+      profile: ci
+
+  build_ios:
+    name: Build iOS App
+    type: build
+    params:
+      platform: ios
+      profile: ci
